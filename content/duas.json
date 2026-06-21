@@ -1,0 +1,58 @@
+[
+  {
+    "id": "talbiyah",
+    "category": "تەلبیە",
+    "title": "تەلبیە",
+    "arabic": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لَا شَرِيكَ لَكَ",
+    "kurdish": "وەڵامم دایەوە ئەی خوای گەورە، تۆ هاوبەشت نییە، هەموو ستایش و نیعمەت و پادشایی بۆ تۆیە.",
+    "transliteration": "Labbayka Allahumma labbayk, labbayka la sharika laka labbayk..."
+  },
+  {
+    "id": "enter-masjid",
+    "category": "دوعای گشتی",
+    "title": "چوونە ناو مزگەوت",
+    "arabic": "بِسْمِ اللَّهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+    "kurdish": "بە ناوی خوای گەورە، سڵاو لەسەر پێغەمبەر. خوایە دەرگاکانی ڕەحمەتت بۆم بکەرەوە.",
+    "transliteration": "Bismillah, wassalatu wassalamu ala rasulillah, Allahumma iftah li abwaba rahmatik."
+  },
+  {
+    "id": "start-tawaf",
+    "category": "تەواف",
+    "title": "دەستپێکی تەواف",
+    "arabic": "بِسْمِ اللَّهِ، اللَّهُ أَكْبَرُ",
+    "kurdish": "بە ناوی خوای گەورە، خوا گەورەترە.",
+    "transliteration": "Bismillah, Allahu Akbar."
+  },
+  {
+    "id": "between-corners",
+    "category": "تەواف",
+    "title": "دوعای باو لە تەواف",
+    "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+    "kurdish": "پەروەردگارا، لە دونیا و لە دواڕۆژ چاکەمان پێ ببەخشە و لە سزای ئاگری دۆزەخمان بپارێزە.",
+    "transliteration": "Rabbana atina fid-dunya hasanah, wa fil-akhirati hasanah, wa qina adhaban-nar."
+  },
+  {
+    "id": "zamzam",
+    "category": "زەمزەم",
+    "title": "دوعای زەمزەم",
+    "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ",
+    "kurdish": "خوایە زانستی سوودبەخش، ڕزقی فراوان و چاکبوونەوە لە هەموو نەخۆشییەک داوات لێ دەکەم.",
+    "transliteration": "Allahumma inni as'aluka ilman nafian, wa rizqan wasian, wa shifa'an min kulli da'."
+  },
+  {
+    "id": "sai-ayah",
+    "category": "سەعی",
+    "title": "لە سەفا و مەروا",
+    "arabic": "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ",
+    "kurdish": "بێگومان سەفا و مەروا لە نیشانەکانی خوای گەورەن.",
+    "transliteration": "Innas-safa wal-marwata min sha'a'irillah."
+  },
+  {
+    "id": "acceptance",
+    "category": "دوعای گشتی",
+    "title": "قبووڵبوون",
+    "arabic": "اللَّهُمَّ تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ",
+    "kurdish": "خوایە لە ئێمە قبووڵ بکە، بەڕاستی تۆ بیسەر و زانایت.",
+    "transliteration": "Allahumma taqabbal minna innaka antas-sami'ul-alim."
+  }
+]

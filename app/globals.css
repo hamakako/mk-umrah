@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-navy: #170c79;
+  --brand-teal: #8acbd0;
+  --brand-cream: #efe3ca;
+  --brand-ink: #17152a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  direction: rtl;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(138, 203, 208, 0.34), transparent 34rem),
+    linear-gradient(180deg, #f9f6ee 0%, #ffffff 44%, #f9f6ee 100%);
+  color: var(--brand-ink);
+  font-family: var(--font-unisirwan-noor), Tahoma, Arial, "Noto Sans Arabic", "Noto Sans", sans-serif;
+}
+
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(138, 203, 208, 0.55);
+}
+
+.font-size-small {
+  font-size: 15px;
+}
+
+.font-size-normal {
+  font-size: 16px;
+}
+
+.font-size-large {
+  font-size: 18px;
+}
+
+.focus-ring {
+  @apply focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-teal/45;
+}
+
+.mk-card {
+  @apply rounded-lg border border-brand-navy/10 bg-white shadow-soft;
+}
+
+.mk-button {
+  @apply focus-ring inline-flex items-center justify-center rounded-lg bg-brand-navy px-5 py-3 text-sm font-bold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-brand-navy/90;
+}
+
+.mk-button-secondary {
+  @apply focus-ring inline-flex items-center justify-center rounded-lg border border-brand-navy/15 bg-white px-5 py-3 text-sm font-bold text-brand-navy transition hover:bg-brand-cream/45;
+}
+
+.ltr {
+  direction: ltr;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+  }
+}

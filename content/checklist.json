@@ -1,0 +1,14 @@
+[
+  { "id": "passport", "label": "پاسپۆرت" },
+  { "id": "visa", "label": "ڤیزا" },
+  { "id": "flight-ticket", "label": "بلیتی فڕۆکە" },
+  { "id": "hotel-booking", "label": "حجزکردنی هوتێل" },
+  { "id": "ihram-clothes", "label": "جلەکانی ئیحڕام" },
+  { "id": "slippers", "label": "پێڵاوی ئاسوودە" },
+  { "id": "medicine", "label": "داروی پێویست" },
+  { "id": "phone-charger", "label": "شەحنەری مۆبایل" },
+  { "id": "small-bag", "label": "جانتا بچووک" },
+  { "id": "cash-card", "label": "پارەی نەقد / کارت" },
+  { "id": "sim-esim", "label": "سیمکارت / eSIM" },
+  { "id": "insurance", "label": "بیمەی گەشت ئەگەر پێویست بوو" }
+]
